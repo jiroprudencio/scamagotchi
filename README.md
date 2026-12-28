@@ -8,7 +8,7 @@ Built for the [GovTech Digital4Good Online Safety Hackathon](https://www.heyspot
 
 ![Scamagotchi at age 22, showing four life stages, S$2,000 in savings, and a simulated phone with Messages, Mail, Calls, Contacts, and Bank.](docs/images/gameplay.png)
 
-*The tertiary stage at age 22. You begin in secondary school at 15.*
+_The tertiary stage at age 22. You begin in secondary school at 15._
 
 ## Run Locally
 
@@ -35,22 +35,22 @@ The [game rules](src/game/game.ts) track which sources you checked before acting
 
 ## Tech Stack
 
-| Purpose | Technology |
-| --- | --- |
-| Phone interface | React and CSS Modules |
-| Game rules | TypeScript |
-| Saved progress | Browser `localStorage` |
-| Prerecorded calls | ElevenLabs |
-| Development and builds | Vite |
+| Purpose                | Technology             |
+| ---------------------- | ---------------------- |
+| Phone interface        | React and CSS Modules  |
+| Game rules             | TypeScript             |
+| Saved progress         | Browser `localStorage` |
+| Prerecorded calls      | ElevenLabs             |
+| Development and builds | Vite                   |
 
 All three calls include transcripts and play from local files. See the [audio and artwork credits](docs/CREDITS.md).
 
 ## Commands
 
-| Command | Purpose |
-| --- | --- |
-| `npm test` | Check the game rules with Vitest. |
-| `npm run build` | Verify recordings, check types, and build the game. |
+| Command            | Purpose                                                                                                          |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------- |
+| `npm test`         | Check the game rules with Vitest.                                                                                |
+| `npm run build`    | Verify recordings, check types, and build the game.                                                              |
 | `npm run test:e2e` | Run [Playwright browser checks](docs/DEVELOPMENT.md#validation) after running `npx playwright install chromium`. |
 
 See the [development guide](docs/DEVELOPMENT.md) for the project structure and recording workflow.
